@@ -10,6 +10,6 @@
     "govuk-prototype-kit": "13.20.5"
   },
   "overrides": {
-    "sass": "1.105.1"
+    "sass": "2.3.0"
   }
 }
